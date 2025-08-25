@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="atm-container">
+    <div id="login-screen" class="screen">
+        <h1>Welcome to the ATM</h1>
+        <p>Please enter your account number and PIN</p>
+        <input type="text" id="account-number-input" placeholder="Account Number">
+        <input type="password" id="pin-input" maxlength="4" placeholder="****">
+        <button id="login-btn">Login</button>
+        <p id="login-message" class="message"></p>
+    </div>
+
+    <div id="main-menu" class="screen" style="display: none;">
+        <h1>ATM</h1>
+        <div class="info-panel">
+            <p>Account: <strong id="account-number-display"></strong></p>
+            <p>Current Balance: <strong id="balance-display">$0.00</strong></p>
+            <p>Remaining Daily Limit: <strong id="limit-display">$0.00</strong></p>
+        </div>
+        <div class="actions">
+            <div class="action-group">
+                <input type="number" id="amount-input" placeholder="Enter amount">
+                <div class="button-row">
+                    <button id="deposit-btn">Deposit</button>
+                    <button id="withdraw-btn">Withdraw</button>
+                </div>
+            </div>
+            <button id="logout-btn">Logout</button>
+        </div>
+        <p id="transaction-message" class="message"></p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
